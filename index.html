@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Stage 1: The Proposal -->
+        <section id="stage1" class="stage active">
+            <div class="content t-center">
+				<h1 class="romantic-font">Will you be my Valentine babiee?</h1>
+                <div class="buttons">
+                    <button id="yesBtn" class="btn primary">Yes! 🤍</button>
+                    <button id="noBtn" class="btn secondary">No</button>
+                </div>
+                <p class="hint">(Try clicking 'No' 😉)</p>
+            </div>
+        </section>
+
+        <!-- Stage 2: The Lock Screen -->
+        <section id="stage2" class="stage hidden">
+            <div class="content t-center">
+                <div class="lock-icon">🔒</div>
+                <h2>Unlock My Heart</h2>
+                <p>The day we found each other (DDMMYYYY)</p>
+                <div class="pin-input-container">
+                    <input type="text" id="pinInput" placeholder="--------" maxlength="8" inputmode="numeric">
+                    <button id="unlockBtn" class="btn primary">Unlock</button>
+                </div>
+                <p id="errorMsg" class="error hidden">Incorrect! Try again ❤️</p>
+            </div>
+        </section>
+
+        <!-- Stage 3: The Timeline -->
+        <section id="stage3" class="stage hidden">
+            <div class="timeline-header t-center">
+                <h1 class="romantic-font">Our Journey Last Year</h1>
+                <p>Scroll down to see our story...</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Memory 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">May 4, 2025</div>
+                        <h3>We look Good..</h3>
+                        <p>Date night at The Clock Tower ❤️</p>
+                        <img src="assets/1.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Aug 7, 2025</div>
+                        <h3>Another Date Night</h3>
+                        <p>You took care of me. 🥹</p>
+                        <img src="assets/2.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Aug 23, 2025</div>
+                        <h3>Our Rainy Day</h3>
+                        <p>Ate Good food and dessert. What a day 😘.</p>
+                        <img src="assets/3.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Aug 26, 2025</div>
+                        <h3>100% True</h3>
+                        <p>Mera babiee bunniee ❤️</p>
+                        <img src="assets/4.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Aug 29, 2025</div>
+                        <h3>Chotu Babiee</h3>
+                        <p>I love you 🫂</p>
+                        <img src="assets/5.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 4, 2025</div>
+                        <h3> Cute Pic</h3>
+                        <p>Leg and BBQ Day 😋</p>
+                        <img src="assets/6.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 7 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 17, 2025</div>
+                        <h3>Our First Vishwakarma Puja</h3>
+                        <p>With you, it felt good. </p>
+                        <img src="assets/7.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 8 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 28, 2025</div>
+                        <h3>Mera cutie babiee</h3>
+                        <p>I love you so much... </p>
+                        <img src="assets/8.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 9 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 29, 2025</div>
+                        <h3>Our Durga Puja</h3>
+                        <p>We are a cute couple!! </p>
+                        <img src="assets/9.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 10 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 30, 20255</div>
+                        <h3>Finally Our Day! </h3>
+                        <p>Our tradition of this photo continues 🥳</p>
+                        <img src="assets/10.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+                <!-- Memory 11 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 30, 2025</div>
+                        <h3>Together Forever</h3>
+                        <p>I can't wait for our future together ❤️</p>
+                        <img src="assets/11.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+             <!-- Memory 12 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 30, 2025</div>
+                        <h3>Ab kya bolun ispe</h3>
+                        <p>Photo Enjoy karo bas ❤️</p>
+                        <img src="assets/12.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+     <!-- Memory 13 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Sept 30, 2025</div>
+                        <h3>Wah Taj!! </h3>
+                        <p>Elegant babiee!! ❤️</p>
+                        <img src="assets/13.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+     <!-- Memory 14 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Oct 06, 2025</div>
+                        <h3>Together Forever</h3>
+                        <p>Dekho mera cute duckiee ❤️</p>
+                        <img src="assets/14.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 15 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Oct 11, 2025</div>
+                        <h3>Ye wala photo bhi to.. </h3>
+                        <p>Platter day pe kissie kaise nahi milega</p>
+                        <img src="assets/15.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 16 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Oct 20, 2025</div>
+                        <h3>Diwali Together</h3>
+                        <p>Hayee meri hone waali Sati Savitri Biwi 😘</p>
+                        <img src="assets/16.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 17 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Oct 21, 2025</div>
+                        <h3>Another Date</h3>
+                        <p>Kuch jada hi bahar khate hai hmlog</p>
+                        <img src="assets/17.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 18 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Oct 21, 2025</div>
+                        <h3>You mee me Indian maal</h3>
+                        <p>Chath k liye jaane se pehle</p>
+                        <img src="assets/18.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 19 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Nov 2, 2025</div>
+                        <h3>Hatt!! </h3>
+                        <p>Mere saath bakchodi</p>
+                        <img src="assets/19.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 20 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Nov 29, 2025</div>
+                        <h3>Our First International Trip ✈️</h3>
+                        <p>Thank you! </p>
+                        <img src="assets/20.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 21 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Nov 29, 2025</div>
+                        <h3>Tried Something New</h3>
+                        <p>A good memory.. </p>
+                        <img src="assets/21.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 22 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Nov 29, 2025</div>
+                        <h3>Thailand Beach pe to banta hai </h3>
+                        <p>Khoobsurati!! </p>
+                        <img src="assets/22.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 23 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 1, 2025</div>
+                        <h3>Breakfast with Hotness </h3>
+                        <p>Aur hi bhukh lag gya ye dekh kar 🤤</p>
+                        <img src="assets/23.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 24 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 1, 2025</div>
+                        <h3>Smile to dekho </h3>
+                        <p>Thank you babiee mera </p>
+                        <img src="assets/24.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+<!-- Memory 25 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 1, 2025</div>
+                        <h3>Ye meri hai!! </h3>
+                        <p>Meri waali maal hai ye. </p>
+                        <img src="assets/25.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 26 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 1, 2025</div>
+                        <h3>Nice!! </h3>
+                        <p>The most beautiful girl in the world ko kissie kar rha </p>
+                        <img src="assets/26.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 27 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 1, 2025</div>
+                        <h3>Welcome to Maya Bay.. </h3>
+                        <p>With the hottest girl in the world.</p>
+                        <img src="assets/27.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 28 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 1, 2025</div>
+                        <h3>Nice one again!! </h3>
+                        <p>With the sexiest girl in the Emerald Pool.</p>
+                        <img src="assets/28.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 29 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 2, 2025</div>
+                        <h3>Hiking Done!! Yay! </h3>
+                        <p>Fittest people on the planet! </p>
+                        <img src="assets/29.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+			<!-- Memory 30 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 2, 2025</div>
+                        <h3>Red Snapper!! </h3>
+                        <p>Having this with you made me happy! </p>
+                        <img src="assets/30.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 31 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 4, 2025</div>
+                        <h3>We are looking damn good! </h3>
+                        <p>Thank you for the sunglasses!</p>
+                        <img src="assets/31.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 32 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 4, 2025</div>
+                        <h3>Happy Moment in Phuket! </h3>
+                        <p>We spent good time together. </p>
+                        <img src="assets/32.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 33 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 4, 2025</div>
+                        <h3>King and Queen of Thailand! </h3>
+                        <p>With my beautiful Queen 😘</p>
+                        <img src="assets/33.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 34 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 4, 2025</div>
+                        <h3>Yellow Beautyy! </h3>
+                        <p>Me happy 😘</p>
+                        <img src="assets/34.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 35 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 4, 2025</div>
+                        <h3>Our last day in Thailand! </h3>
+                        <p>Happy memories with you! </p>
+                        <img src="assets/35.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 36 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 25, 2025</div>
+                        <h3>Christmas Celebrations! </h3>
+                        <p>I am glad to be yours! </p>
+                        <img src="assets/36.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 37 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 25, 2025</div>
+                        <h3>Merry Christmas Babiee!! </h3>
+                        <p>I love you so much! 😘</p>
+                        <img src="assets/37.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 38 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Dec 30, 2025</div>
+                        <h3>Ending the year with BBQ Nation! </h3>
+                        <p>Looking forward to another beautiful year with you! 😘</p>
+                        <img src="assets/38.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 39 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Jan 13, 2026</div>
+                        <h3>Be always this and always mine </h3>
+                        <p>I love you so so much! </p>
+                        <img src="assets/39.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+			<!-- Memory 40 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Jan 13, 2026</div>
+                        <h3>We are the best! </h3>
+                        <p>khoob jalebi khilayi hai mereko.. </p>
+                        <img src="assets/40.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 41 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Jan 18, 2026</div>
+                        <h3>A day well spent in Jaipur Lit Fest! </h3>
+                        <p>I will always be with you. </p>
+                        <img src="assets/41.jpg" alt="Memory 1">
+                    </div>
+                </div>
+
+				<!-- Memory 42 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="date">Jan 23, 2026</div>
+                        <h3>Always together forever! </h3>
+                        <p>Be my Valentine pleaseee... </p>
+                        <img src="assets/42.jpg" alt="Memory 1">
+                    </div>
+                </div>
+				
+            <div class="final-celebration t-center">
+                <h1 class="romantic-font">Happy Valentine's Day!</h1>
+                <p>You are my babiee bacha! 😘</p>
+                <div class="heart-beat">❤️</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Canvas for Confetti -->
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
